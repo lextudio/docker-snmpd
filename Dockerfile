@@ -1,10 +1,10 @@
 # Use a minimal Alpine image
-FROM alpine:3.14
+FROM alpine:3.25
 
 # Metadata
 LABEL maintainer="support@lextudio.com"
 LABEL description="Docker image for running snmpd (Net-SNMP Daemon)"
-LABEL version="1.0"
+LABEL version="1.1"
 
 # Install snmpd and bash for debugging
 RUN apk add --no-cache net-snmp bash
